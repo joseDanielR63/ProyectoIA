@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "nivel": 1,
+    "dificultad": 1,
+    "pregunta": "¿Qué significa una luz roja en el semáforo?",
+    "imagen": "./assets/images/semaforo-rojo.jpg",
+    "opciones": [
+      {"texto": "Avanzar con precaución", "correcta": false},
+      {"texto": "Detenerse completamente", "correcta": true},
+      {"texto": "Girar a la derecha", "correcta": false},
+      {"texto": "Acelerar para pasar rápido", "correcta": false}
+    ],
+    "explicacion": "La luz roja indica detención obligatoria antes de la línea de pare."
+  },
+  {
+    "id": 2,
+    "nivel": 1,
+    "dificultad": 1,
+    "pregunta": "¿Cuál es la velocidad máxima en zona escolar?",
+    "imagen": "./assets/images/zona-escolar.jpg",
+    "opciones": [
+      {"texto": "60 km/h", "correcta": false},
+      {"texto": "40 km/h", "correcta": false},
+      {"texto": "20 km/h", "correcta": true},
+      {"texto": "80 km/h", "correcta": false}
+    ],
+    "explicacion": "En zona escolar la velocidad máxima es 20 km/h para proteger a los niños."
+  },
+  {
+    "id": 3,
+    "nivel": 1,
+    "dificultad": 1.5,
+    "pregunta": "¿Qué debe hacer al ver una señal de CEDA EL PASO?",
+    "imagen": "./assets/images/ceda-paso.jpg",
+    "opciones": [
+      {"texto": "Acelerar", "correcta": false},
+      {"texto": "Detenerse obligatoriamente", "correcta": false},
+      {"texto": "Ceder el paso a otros vehículos", "correcta": true},
+      {"texto": "Tocar el claxon", "correcta": false}
+    ],
+    "explicacion": "La señal de ceda el paso indica que debe permitir pasar a otros vehículos."
+  },
+  {
+    "id": 4,
+    "nivel": 1,
+    "dificultad": 1.5,
+    "pregunta": "¿Qué indica una señal amarilla intermitente?",
+    "imagen": "./assets/images/semaforo-amarillo.jpg",
+    "opciones": [
+      {"texto": "Alto obligatorio", "correcta": false},
+      {"texto": "Precaución y reducir velocidad", "correcta": true},
+      {"texto": "Paso libre", "correcta": false},
+      {"texto": "Dirección obligatoria", "correcta": false}
+    ],
+    "explicacion": "La luz amarilla intermitente indica precaución y reducir la velocidad."
+  },
+  {
+    "id": 5,
+    "nivel": 1,
+    "dificultad": 1.5,
+    "pregunta": "¿Cuándo se debe usar el cinturón de seguridad?",
+    "imagen": "./assets/images/cinturon-seguridad.jpg",
+    "opciones": [
+      {"texto": "Solo en carretera", "correcta": false},
+      {"texto": "Siempre, en cualquier trayecto", "correcta": true},
+      {"texto": "Solo de noche", "correcta": false},
+      {"texto": "Cuando se va a alta velocidad", "correcta": false}
+    ],
+    "explicacion": "El cinturón de seguridad debe usarse siempre, en cualquier trayecto."
+  },
+  {
+    "id": 6,
+    "nivel": 2,
+    "dificultad": 2,
+    "pregunta": "¿Qué acción toma en un cruce sin señales?",
+    "imagen": "./assets/images/cruce-sin-señales.jpg",
+    "opciones": [
+      {"texto": "El vehículo de la derecha tiene preferencia", "correcta": true},
+      {"texto": "El vehículo más rápido pasa primero", "correcta": false},
+      {"texto": "Se pasa por turnos", "correcta": false},
+      {"texto": "El vehículo de la izquierda tiene preferencia", "correcta": false}
+    ],
+    "explicacion": "En cruces sin señales, tiene preferencia el vehículo que viene por la derecha."
+  },
+  {
+    "id": 7,
+    "nivel": 2,
+    "dificultad": 2,
+    "pregunta": "¿Qué indica una señal circular roja con franja blanca?",
+    "imagen": "./assets/images/prohibido-paso.jpg",
+    "opciones": [
+      {"texto": "Prohibido el paso", "correcta": true},
+      {"texto": "Velocidad máxima", "correcta": false},
+      {"texto": "Estacionamiento permitido", "correcta": false},
+      {"texto": "Dirección obligatoria", "correcta": false}
+    ],
+    "explicacion": "La señal circular roja con franja blanca indica prohibición de paso."
+  },
+  {
+    "id": 8,
+    "nivel": 2,
+    "dificultad": 2.5,
+    "pregunta": "¿Cuándo puede rebasar en línea continua?",
+    "imagen": "./assets/images/linea-continua.jpg",
+    "opciones": [
+      {"texto": "Nunca", "correcta": true},
+      {"texto": "Solo de día", "correcta": false},
+      {"texto": "Si no viene nadie en sentido contrario", "correcta": false},
+      {"texto": "Solo en emergencias", "correcta": false}
+    ],
+    "explicacion": "La línea continua indica prohibición absoluta de rebasar."
+  },
+  {
+    "id": 9,
+    "nivel": 2,
+    "dificultad": 2.5,
+    "pregunta": "¿Qué debe hacer al aproximarse a un autobús escolar detenido?",
+    "imagen": "./assets/images/autobus-escolar.jpg",
+    "opciones": [
+      {"texto": "Acelerar para pasar rápido", "correcta": false},
+      {"texto": "Detenerse completamente", "correcta": true},
+      {"texto": "Tocar el claxon", "correcta": false},
+      {"texto": "Cambiar de carril", "correcta": false}
+    ],
+    "explicacion": "Debe detenerse completamente cuando un autobús escolar está recogiendo o dejando niños."
+  },
+  {
+    "id": 10,
+    "nivel": 2,
+    "dificultad": 2.5,
+    "pregunta": "¿Qué indica una señal triangular con fondo amarillo?",
+    "imagen": "./assets/images/señal-advertencia.jpg",
+    "opciones": [
+      {"texto": "Peligro o advertencia", "correcta": true},
+      {"texto": "Obligación", "correcta": false},
+      {"texto": "Prohibición", "correcta": false},
+      {"texto": "Información", "correcta": false}
+    ],
+    "explicacion": "Las señales triangulares amarillas indican peligro o advertencia."
+  },
+  {
+    "id": 11,
+    "nivel": 3,
+    "dificultad": 3,
+    "pregunta": "¿Qué hacer al encontrar hielo en la carretera?",
+    "imagen": "./assets/images/carretera-hielo.jpg",
+    "opciones": [
+      {"texto": "Frenar bruscamente", "correcta": false},
+      {"texto": "Acelerar para pasar rápido", "correcta": false},
+      {"texto": "Reducir velocidad suavemente", "correcta": true},
+      {"texto": "Mantener la velocidad", "correcta": false}
+    ],
+    "explicacion": "En piso helado debe reducir velocidad suavemente sin frenar bruscamente."
+  },
+  {
+    "id": 12,
+    "nivel": 3,
+    "dificultad": 3,
+    "pregunta": "¿Cuál es la distancia de seguimiento segura en autopista?",
+    "imagen": "./assets/images/autopista.jpg",
+    "opciones": [
+      {"texto": "1 segundo", "correcta": false},
+      {"texto": "2 segundos", "correcta": false},
+      {"texto": "3 segundos", "correcta": true},
+      {"texto": "5 segundos", "correcta": false}
+    ],
+    "explicacion": "La regla de los 3 segundos asegura distancia suficiente para reaccionar."
+  },
+  {
+    "id": 13,
+    "nivel": 3,
+    "dificultad": 3,
+    "pregunta": "¿Qué hacer si su vehículo sufre un pinchazo en carretera?",
+    "imagen": "./assets/images/pinchazo-llanta.jpg",
+    "opciones": [
+      {"texto": "Frenar bruscamente", "correcta": false},
+      {"texto": "Sujetar el volante firme y reducir velocidad gradualmente", "correcta": true},
+      {"texto": "Acelerar para llegar más rápido", "correcta": false},
+      {"texto": "Girar bruscamente hacia la berma", "correcta": false}
+    ],
+    "explicacion": "Debe sujetar el volante con firmeza y reducir velocidad gradualmente."
+  },
+  {
+    "id": 14,
+    "nivel": 3,
+    "dificultad": 3,
+    "pregunta": "¿Cuándo se deben usar las luces antiniebla?",
+    "imagen": "./assets/images/niebla-carretera.jpg",
+    "opciones": [
+      {"texto": "Siempre de noche", "correcta": false},
+      {"texto": "En condiciones de baja visibilidad por niebla o lluvia intensa", "correcta": true},
+      {"texto": "En túneles", "correcta": false},
+      {"texto": "Para adelantar", "correcta": false}
+    ],
+    "explicacion": "Las luces antiniebla se usan en condiciones de baja visibilidad."
+  },
+  {
+    "id": 15,
+    "nivel": 3,
+    "dificultad": 3,
+    "pregunta": "¿Qué indica un semáforo con flecha verde a la derecha?",
+    "imagen": "./assets/images/semaforo-flecha.jpg",
+    "opciones": [
+      {"texto": "Giro prohibido", "correcta": false},
+      {"texto": "Giro permitido con precaución", "correcta": true},
+      {"texto": "Alto obligatorio", "correcta": false},
+      {"texto": "Solo vehículos pesados", "correcta": false}
+    ],
+    "explicacion": "La flecha verde permite el giro en la dirección indicada con precaución."
+  },
+  {
+    "id": 16,
+    "nivel": 1,
+    "dificultad": 1,
+    "pregunta": "¿Qué significa una señal azul circular?",
+    "imagen": "./assets/images/señal-azul.jpg",
+    "opciones": [
+      {"texto": "Prohibición", "correcta": false},
+      {"texto": "Obligación", "correcta": true},
+      {"texto": "Peligro", "correcta": false},
+      {"texto": "Recomendación", "correcta": false}
+    ],
+    "explicacion": "Las señales azules circulares indican obligación."
+  },
+  {
+    "id": 17,
+    "nivel": 2,
+    "dificultad": 2,
+    "pregunta": "¿Qué hacer al escuchar una sirena de emergencia?",
+    "imagen": "./assets/images/vehiculo-emergencia.jpg",
+    "opciones": [
+      {"texto": "Acelerar", "correcta": false},
+      {"texto": "Detenerse en el carril", "correcta": false},
+      {"texto": "Ceder el paso y facilitar el paso", "correcta": true},
+      {"texto": "Tocar el claxon", "correcta": false}
+    ],
+    "explicacion": "Debe ceder el paso a vehículos de emergencia con sirena."
+  },
+  {
+    "id": 18,
+    "nivel": 2,
+    "dificultad": 2.5,
+    "pregunta": "¿Cuál es la velocidad máxima en zona urbana?",
+    "imagen": "./assets/images/zona-urbana.jpg",
+    "opciones": [
+      {"texto": "80 km/h", "correcta": false},
+      {"texto": "60 km/h", "correcta": false},
+      {"texto": "50 km/h", "correcta": true},
+      {"texto": "40 km/h", "correcta": false}
+    ],
+    "explicacion": "En zona urbana la velocidad máxima es generalmente 50 km/h."
+  },
+  {
+    "id": 19,
+    "nivel": 3,
+    "dificultad": 3,
+    "pregunta": "¿Qué indica un cartel naranja en la carretera?",
+    "imagen": "./assets/images/zona-construccion.jpg",
+    "opciones": [
+      {"texto": "Zona de escuelas", "correcta": false},
+      {"texto": "Zona de construcción", "correcta": true},
+      {"texto": "Zona residencial", "correcta": false},
+      {"texto": "Zona industrial", "correcta": false}
+    ],
+    "explicacion": "Los carteles naranjas indican zonas de construcción o trabajos en la vía."
+  },
+  {
+    "id": 20,
+    "nivel": 3,
+    "dificultad": 3,
+    "pregunta": "¿Cuándo se debe usar el freno de motor?",
+    "imagen": "./assets/images/bajada-montaña.jpg",
+    "opciones": [
+      {"texto": "Nunca", "correcta": false},
+      {"texto": "En bajadas prolongadas", "correcta": true},
+      {"texto": "Solo en emergencias", "correcta": false},
+      {"texto": "En ciudad", "correcta": false}
+    ],
+    "explicacion": "El freno de motor se usa en bajadas prolongadas para evitar sobrecalentar los frenos."
+  }
+]

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conductor Responsable - Simulador de Educación Vial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fondos dinámicos animados -->
+    <div class="background-animation">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+    </div>
+
+    <!-- Sistema de partículas -->
+    <div class="particles" id="particles"></div>
+
+    <div id="app">
+        <!-- Pantalla de Inicio -->
+        <div id="inicio" class="pantalla activa">
+            <div class="container">
+                <h1 class="gradient-text" data-text="🚦 Conductor Responsable">🚦 Conductor Responsable</h1>
+                <p class="subtitulo">Simulador Interactivo de Educación Vial</p>
+                <p><strong>🎯 10 preguntas desafiantes • 🏆 100 puntos máximo</strong></p>
+                <p class="subtitulo">Demuestra tus conocimientos viales y conviértete en un conductor ejemplar</p>
+                
+                <div style="margin: 30px 0;">
+                    <button id="btnComenzar" class="btn-principal">🎮 Comenzar Juego</button>
+                    <button id="btnContinuar" class="btn-secundario">🔄 Continuar</button>
+                </div>
+
+                <div class="game-footer">
+                    <p>Desarrollado con 💙 para promover la seguridad vial</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pantalla de Juego -->
+        <div id="juego" class="pantalla">
+            <div class="container">
+                <!-- Header del juego -->
+                <div class="header-juego">
+                    <div class="info-jugador">
+                        <div class="valor" id="nivelActual">1</div>
+                        <div class="etiqueta">Nivel</div>
+                    </div>
+                    <div class="info-jugador">
+                        <div class="valor" id="puntajeActual">0</div>
+                        <div class="etiqueta">Puntaje</div>
+                    </div>
+                    <div class="info-jugador">
+                        <div class="valor" id="vidas">3</div>
+                        <div class="etiqueta">Vidas</div>
+                    </div>
+                    <div class="progreso">
+                        <div class="progreso-texto">
+                            <span>Progreso</span>
+                            <span id="contadorPreguntas">0/10</span>
+                        </div>
+                        <div class="barra-progreso">
+                            <div id="barraProgreso" style="width: 0%; height: 100%; background: linear-gradient(90deg, #9b59b6, #8e44ad); border-radius: 7px; transition: width 0.8s ease;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contenido de la pregunta -->
+                <div class="pregunta-container">
+                    <div class="escenario">
+                        <img id="imagenEscenario" src="" alt="Escenario vial">
+                    </div>
+                    <div class="pregunta-info">
+                        <h2 id="textoPregunta">¿Qué significa una luz roja en el semáforo?</h2>
+                        <div id="opciones" class="opciones">
+                            <!-- Las opciones se generan dinámicamente -->
+                        </div>
+                        <div id="retroalimentacion" class="retroalimentacion"></div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 30px;">
+                    <button id="btnMenu" class="btn-secundario">🏠 Menú Principal</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pantalla de Resultados -->
+        <div id="resultados" class="pantalla">
+            <div class="container">
+                <h1>🎉 Resultados Finales</h1>
+                
+                <div id="estadisticas" class="estadisticas">
+                    <!-- Las estadísticas se generan dinámicamente -->
+                </div>
+
+                <div id="reconocimiento" class="reconocimiento">
+                    <!-- El diploma se genera dinámicamente -->
+                </div>
+
+                <div style="margin: 30px 0;">
+                    <button id="btnReiniciar" class="btn-principal">🔄 Jugar Nuevamente</button>
+                    <button id="btnMenu2" class="btn-secundario">🏠 Menú Principal</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Elementos de audio -->
+    <audio id="sonidoCorrecto" preload="auto">
+        <source src="./assets/sounds/bien.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="sonidoError" preload="auto">
+        <source src="./assets/sounds/error.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="sonidoVictoria" preload="auto">
+        <source src="./assets/sounds/victoria.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="ia-system.js"></script>
+    <script src="script.js"></script>
+    
+    <!-- Script para efectos visuales -->
+    <script>
+        // Crear partículas dinámicas
+        function crearParticulas() {
+            const particlesContainer = document.getElementById('particles');
+            const particleCount = 30;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                
+                // Posición aleatoria
+                const left = Math.random() * 100;
+                const size = Math.random() * 4 + 1;
+                const duration = Math.random() * 10 + 5;
+                const delay = Math.random() * 5;
+                
+                particle.style.left = left + 'vw';
+                particle.style.width = size + 'px';
+                particle.style.height = size + 'px';
+                particle.style.animationDuration = duration + 's';
+                particle.style.animationDelay = delay + 's';
+                
+                particlesContainer.appendChild(particle);
+            }
+        }
+
+        // Inicializar efectos visuales cuando se carga la página
+        document.addEventListener('DOMContentLoaded', function() {
+            crearParticulas();
+            
+            // Efecto de aparición suave para los contenedores
+            const containers = document.querySelectorAll('.container');
+            containers.forEach(container => {
+                container.style.opacity = '0';
+                container.style.transform = 'translateY(20px)';
+                
+                setTimeout(() => {
+                    container.style.transition = 'all 0.6s ease-out';
+                    container.style.opacity = '1';
+                    container.style.transform = 'translateY(0)';
+                }, 100);
+            });
+        });
+
+        // Efecto de interacción para botones
+        document.addEventListener('click', function(e) {
+            if (e.target.classList.contains('btn-principal') || 
+                e.target.classList.contains('btn-secundario') ||
+                e.target.classList.contains('opcion')) {
+                
+                // Crear efecto de onda
+                const ripple = document.createElement('div');
+                ripple.style.position = 'fixed';
+                ripple.style.borderRadius = '50%';
+                ripple.style.background = 'rgba(255, 255, 255, 0.6)';
+                ripple.style.transform = 'scale(0)';
+                ripple.style.animation = 'ripple 0.6s linear';
+                ripple.style.pointerEvents = 'none';
+                
+                const size = Math.max(e.target.offsetWidth, e.target.offsetHeight);
+                ripple.style.width = ripple.style.height = size + 'px';
+                ripple.style.left = e.clientX - size / 2 + 'px';
+                ripple.style.top = e.clientY - size / 2 + 'px';
+                
+                document.body.appendChild(ripple);
+                
+                setTimeout(() => {
+                    ripple.remove();
+                }, 600);
+            }
+        });
+
+        // Agregar estilo para la animación de ripple
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes ripple {
+                to {
+                    transform: scale(4);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
